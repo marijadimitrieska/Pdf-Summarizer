@@ -1,0 +1,329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\marijaProjects\\PdfSummarizer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\services\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\services\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\views\\ollama\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\views\\ollama\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\models\\embeddingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\models\\embeddingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\services\\iollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\services\\iollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\services\\ipdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\services\\ipdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\models\\ollamaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\models\\ollamaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\models\\vectorchunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\models\\vectorchunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\models\\questionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\models\\questionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\models\\questionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\models\\questionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\models\\pdfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\models\\pdfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\controllers\\ollamacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\controllers\\ollamacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\services\\ivectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\services\\ivectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\services\\inmemoryvectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\services\\inmemoryvectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|c:\\marijaprojects\\pdfsummarizer\\pdfsummarizer\\services\\ragservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7477DF00-8EDF-4040-AB89-D1816D101331}|PdfSummarizer\\PdfSummarizer.csproj|solutionrelative:pdfsummarizer\\services\\ragservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OllamaService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\OllamaService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Services\\OllamaService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\OllamaService.cs",
+              "RelativeToolTip": "PdfSummarizer\\Services\\OllamaService.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAwwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:59:14.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Services\\PdfService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\PdfService.cs",
+              "RelativeToolTip": "PdfSummarizer\\Services\\PdfService.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:08:58.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Views\\Ollama\\Index.cshtml",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Views\\Ollama\\Index.cshtml",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Views\\Ollama\\Index.cshtml",
+              "RelativeToolTip": "PdfSummarizer\\Views\\Ollama\\Index.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAowEQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T08:41:39.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmbeddingResponse.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\EmbeddingResponse.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Models\\EmbeddingResponse.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\EmbeddingResponse.cs",
+              "RelativeToolTip": "PdfSummarizer\\Models\\EmbeddingResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:54:17.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IOllamaService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\IOllamaService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Services\\IOllamaService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\IOllamaService.cs",
+              "RelativeToolTip": "PdfSummarizer\\Services\\IOllamaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:57:45.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\appsettings.json",
+              "RelativeDocumentMoniker": "PdfSummarizer\\appsettings.json",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\appsettings.json",
+              "RelativeToolTip": "PdfSummarizer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T08:38:33.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Program.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Program.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Program.cs",
+              "RelativeToolTip": "PdfSummarizer\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T08:37:33.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPdfService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\IPdfService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Services\\IPdfService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\IPdfService.cs",
+              "RelativeToolTip": "PdfSummarizer\\Services\\IPdfService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:07:05.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OllamaResponse.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\OllamaResponse.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Models\\OllamaResponse.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\OllamaResponse.cs",
+              "RelativeToolTip": "PdfSummarizer\\Models\\OllamaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:44:28.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QuestionRequest.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\QuestionRequest.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Models\\QuestionRequest.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\QuestionRequest.cs",
+              "RelativeToolTip": "PdfSummarizer\\Models\\QuestionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:55:10.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuestionResponse.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\QuestionResponse.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Models\\QuestionResponse.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\QuestionResponse.cs",
+              "RelativeToolTip": "PdfSummarizer\\Models\\QuestionResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:55:26.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VectorChunk.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\VectorChunk.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Models\\VectorChunk.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\VectorChunk.cs",
+              "RelativeToolTip": "PdfSummarizer\\Models\\VectorChunk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:54:47.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PdfDocument.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\PdfDocument.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Models\\PdfDocument.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Models\\PdfDocument.cs",
+              "RelativeToolTip": "PdfSummarizer\\Models\\PdfDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:54:50.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PdfSummarizer\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T11:51:25.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PdfSummarizer\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T11:45:31.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OllamaController.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Controllers\\OllamaController.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Controllers\\OllamaController.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Controllers\\OllamaController.cs",
+              "RelativeToolTip": "PdfSummarizer\\Controllers\\OllamaController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwCAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T14:28:17.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InMemoryVectorStoreService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\InMemoryVectorStoreService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Services\\InMemoryVectorStoreService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\InMemoryVectorStoreService.cs",
+              "RelativeToolTip": "PdfSummarizer\\Services\\InMemoryVectorStoreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:56:52.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IVectorStoreService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\IVectorStoreService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Services\\IVectorStoreService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\IVectorStoreService.cs",
+              "RelativeToolTip": "PdfSummarizer\\Services\\IVectorStoreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:55:37.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RagService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\RagService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizer\\Services\\RagService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizer\\PdfSummarizer\\Services\\RagService.cs",
+              "RelativeToolTip": "PdfSummarizer\\Services\\RagService.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAIwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:20:36.165Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
